@@ -1,0 +1,45 @@
+dataset:
+  name: Lung9_1
+  sc_file: ../data/NSCLC_9_1_reference.h5ad
+  srt_file: ../data/NSCLC_9_1_target.h5ad
+  label_column: label
+
+evaluation:
+  gt_column: label
+  filter_label: null
+  filter_case_insensitive: false
+
+model:
+  style_hidden_dims: [512, 256, 128, 64]
+  cls_hidden_dims: [96, 48, 24]
+  gnn_hidden_dims: [640]
+  style_dim: 96
+
+training:
+  epochs_style_transfer: 300
+  epochs_cls: 25
+  epochs_rl: 150
+  epochs_gnn: 50
+  lr_pretrain: 0.0001
+  lr_gnn: 0.0001
+  agent_lr: 0.0001
+  alpha: 1.0
+  content_weight: 1.0
+  gamma: 2.0
+  cs_weight: 2.0
+
+curation:
+  beta: 0.30
+  trusted_ratio: 0.15
+  rl_threshold: 0.40
+  rl_agent_hidden: 128
+
+graph:
+  Kn: 8
+  gnn_input_mode: st_denoised
+
+runtime:
+  seed: 2026
+  device: cuda
+  batch_size: 2048
+  num_parts: 10
