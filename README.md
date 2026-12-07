@@ -87,3 +87,7 @@ Select the environment in which `requirements.txt` was installed, then choose **
 5. predicts one label for each of the 85,904 target observations;
 6. reports Accuracy, Macro-F1, and MCC; and
 7. visualizes predicted and ground-truth annotations with a shared color mapping.
+
+##  Citing
+
+TraceST: Reference-Conditioned Style Transfer with Trust-Guided Label Curation for Single-Cell Spatial Transcriptomics Annotation, AAAI 2027
