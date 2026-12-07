@@ -1,4 +1,4 @@
-# TraceST: Reference-Conditioned Style Transfer with Trust-Guided Label Curation for Single-Cell Spatial Transcriptomics Annotation
+## TraceST: Reference-Conditioned Style Transfer with Trust-Guided Label Curation for Single-Cell Spatial Transcriptomics Annotation
 
 ## Abstract
 
