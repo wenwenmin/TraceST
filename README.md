@@ -60,6 +60,8 @@ The released YAML sets `device: cuda`; an NVIDIA CUDA GPU is therefore required 
 
 ## Data and evaluation protocol
 
+All data used in this work are available at:  https://zenodo.org/records/20608538
+
 | File                            | Role                           |        Shape | Observation fields                                    |
 | ------------------------------- | ------------------------------ | -----------: | ----------------------------------------------------- |
 | `data/NSCLC_9_1_reference.h5ad` | Annotated scRNA-seq reference  | 49,467 x 952 | `obs["label"]`                                        |
