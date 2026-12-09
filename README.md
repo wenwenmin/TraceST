@@ -8,10 +8,10 @@ Accurate cell-type annotation at single-cell resolution is fundamental to charac
 
 TraceST is a trust-guided reference-conditioned framework for single-cell spatial transcriptomics annotation. This repository includes the TraceST implementation and a self-contained reproduction case for the Lung9_1 experiment, with a fixed experiment configuration, processed reference and target AnnData objects, and an executable evaluation notebook.
 
-![TraceST](Fig1.png)
+![TraceST](fig1.png)
 **Figure 1:** TraceST transfers cell-type knowledge from annotated scRNA-seq references to unlabeled cell-level spatial transcriptomics data and produces spatially resolved cell-type annotations.
 
-![TraceST](Fig2.png)
+![TraceST](fig2.png)
 **Figure 2:** Overview of TraceST. Reference-conditioned style transfer combines matched scRNA-seq content prototypes with ST-specific style to generate spatial features. A trust-guided graph policy then curates pseudo-labels using classifier evidence and trusted-neighbor support, after which a spatial GNN produces final cell-type annotations.
 
 ## Package layout
